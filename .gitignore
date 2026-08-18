@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+output/
+
+# Locally generated teaching images; keep the repository code-focused.
+/Pd-low-index-surfaces-111-110-100.png
+/same-fcc-Pd-different-surfaces.png
